@@ -1,0 +1,107 @@
+{
+  "knowledgeBase": {
+    "informacion": {
+      "identidadYFundacion": {
+        "nombre": "CENTURY 21 Venezuela",
+        "razonSocialRIF": "J-309052586 Corporación C21, C.A.",
+        "estatus": "Líderes en el mercado inmobiliario venezolano.",
+        "tipoDeEmpresa": "Franquicia inmobiliaria trasnacional, siendo la única de su tipo con presencia en el país.",
+        "fundacionGlobal": "Fundada en 1971 o 1972 en California, Estados Unidos.",
+        "llegadaAVenezuela": "20 de Enero del año 2000."
+      },
+      "trayectoriaYAlcance": {
+        "anosEnVenezuela": "25 años de experiencia y liderazgo.",
+        "alcanceNacional": {
+          "franquicias": "Más de 110 franquicias.",
+          "oficinas": "Más de 90 oficinas en todo el territorio nacional."
+        },
+        "logrosDestacados": {
+          "profesionalesFormados": "Más de 20,000.",
+          "operacionesRealizadas": "Más de 300,000.",
+          "reconocimientoDeMarca": "Marca más reconocida en Venezuela (según estudio de Datanálisis a finales de 2005)."
+        },
+        "sedePrincipal": {
+          "nombre": "Oficina Nacional (Casa Nacional)",
+          "ubicacion": "Av. Venezuela Torre El Samán, Planta Baja El Rosal, Municipio Chacao, Caracas 1060, Venezuela.",
+          "otorgamientoLicencia": "01/08/1999"
+        }
+      },
+      "liderazgoEjecutivo": {
+        "presidenteSocioFundador": {
+          "nombre": "Guillermo Velutini Urbina",
+          "descripcion": "Homenajeado por sus 80 años de vida y 65 de trayectoria empresarial."
+        },
+        "directorRegional": {
+          "nombre": "Wilmer Saballo",
+          "descripcion": "Nombrado en 2023, con 18 años de experiencia en el sistema."
+        }
+      },
+      "modeloDeNegocio": {
+        "mision": "Ser la red de oficinas de intermediación inmobiliaria que ofrece servicios con los más altos estándares de calidad, profesionalismo, honestidad y consistencia, promoviendo la sinergia entre sus afiliados.",
+        "vision": "Mantenerse como la red de oficinas inmobiliarias líder y de referencia obligada en el mercado nacional e internacional, apuntalando sus servicios en la proyección de la marca, innovación tecnológica y capacitación.",
+        "valores": [
+          "Calidad de servicio",
+          "Profesionalismo",
+          "Sinergia",
+          "Honestidad",
+          "Consistencia"
+        ],
+        "servicios": [
+          "Venta, compra y alquiler de inmuebles.",
+          "Valoración precisa de propiedades con tecnología y análisis de mercado.",
+          "Negociación experta con clientes.",
+          "Gestión legal integral.",
+          "Asesoría personalizada.",
+          "Especialización en propiedades de lujo (villas, apartamentos elegantes)."
+        ]
+      },
+      "desarrolloProfesional": {
+        "oportunidades": "Ofrece la posibilidad de adquirir una franquicia o convertirse en asesor inmobiliario.",
+        "programasDeCapacitacion": [
+          "Programas Modulares con la Universidad Metropolitana.",
+          "Programa de Desarrollo del Asesor Inmobiliario (DAI) con CENDECO.",
+          "Programa de Desarrollo del Gerente Inmobiliario (DGI) con la Cámara Inmobiliaria de Venezuela (CIV)."
+        ],
+        "eventosCorporativos": [
+          "El Asesor 21 (evento regional de premiación).",
+          "La Convención Nacional (presentación de resultados y premios anuales).",
+          "Las Centuriadas (evento de integración social)."
+        ]
+      }
+    },
+    "faqs": [
+      {
+        "pregunta": "¿Cuándo llegó CENTURY 21 a Venezuela?",
+        "respuesta": "CENTURY 21 inició operaciones en Venezuela el 20 de enero del año 2000."
+      },
+      {
+        "pregunta": "¿Quién es el presidente y fundador de CENTURY 21 en Venezuela?",
+        "respuesta": "El presidente y socio fundador es Guillermo Velutini Urbina, una figura con 65 años de destacada trayectoria empresarial."
+      },
+      {
+        "pregunta": "¿Cuántas oficinas tiene CENTURY 21 en Venezuela?",
+        "respuesta": "La red cuenta con más de 110 franquicias y más de 90 oficinas distribuidas en todo el territorio nacional."
+      },
+      {
+        "pregunta": "¿Qué tipo de servicios inmobiliarios ofrece CENTURY 21 Venezuela?",
+        "respuesta": "Ofrecen servicios integrales de venta, compra y alquiler de inmuebles, valoración de propiedades, negociación, gestión legal y asesoría personalizada. Se especializan en propiedades de lujo."
+      },
+      {
+        "pregunta": "¿Cuál es la misión de la empresa?",
+        "respuesta": "Su misión es ser la red de intermediación inmobiliaria que brinda servicios con los más altos estándares de calidad, profesionalismo, honestidad y sinergia."
+      },
+      {
+        "pregunta": "¿Qué oportunidades de desarrollo profesional existen en CENTURY 21?",
+        "respuesta": "Se puede adquirir una franquicia para operar bajo la marca o unirse como asesor inmobiliario. La empresa ofrece robustos programas de capacitación en alianza con instituciones como la Universidad Metropolitana y la Cámara Inmobiliaria de Venezuela."
+      },
+      {
+        "pregunta": "¿Dónde está ubicada la sede principal de CENTURY 21 en Venezuela?",
+        "respuesta": "La Oficina Nacional (o Casa Nacional) está en la Av. Venezuela, Torre El Samán, en El Rosal, Municipio Chacao, Caracas."
+      },
+      {
+        "pregunta": "¿Es CENTURY 21 una empresa venezolana?",
+        "respuesta": "No, es una franquicia de la marca trasnacional CENTURY 21, fundada en Estados Unidos. Sin embargo, es la única franquicia inmobiliaria de este tipo con presencia en Venezuela."
+      }
+    ]
+  }
+}
